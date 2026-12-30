@@ -1,15 +1,85 @@
 {
- "updated": "2026-12-29T23:40:41.288Z",
+ "updated": "2026-12-30T06:32:23.540Z",
  "news": [
   {
-   "title": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
-   "time": "2026-12-29T22:11:00.000Z"
+   "title": "北朝鮮キム総書記「日本は地域の最も重大な安全保障上の脅威」",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99452",
+   "time": "2026-12-30T05:07:41.000Z"
+  },
+  {
+   "title": "“中国軍 台湾上陸作戦能力 大幅向上させる可能性”米国防総省",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99451",
+   "time": "2026-12-30T05:02:35.000Z"
   },
   {
    "title": "【動画】Pickup NEWS（12月30日）",
    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99298",
-   "time": "2026-12-29T21:48:51.000Z"
+   "time": "2026-12-30T04:43:07.000Z"
+  },
+  {
+   "title": "兵庫 明石 大蔵海岸陥没事故から25年 市長らが再発防止誓う",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99440",
+   "time": "2026-12-30T04:28:00.000Z"
+  },
+  {
+   "title": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99423",
+   "time": "2026-12-30T04:15:00.000Z"
+  },
+  {
+   "title": "子どもの学習費 ほぼすべての学校段階で過去最高に 文科省調査",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99439",
+   "time": "2026-12-30T03:56:00.000Z"
+  },
+  {
+   "title": "世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99426",
+   "time": "2026-12-30T03:53:45.000Z"
+  },
+  {
+   "title": "大阪 生野区の住宅火災 男女2人死亡 高齢夫婦と連絡取れず",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99352",
+   "time": "2026-12-30T03:09:00.000Z"
+  },
+  {
+   "title": "北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99404",
+   "time": "2026-12-30T02:40:00.000Z"
+  },
+  {
+   "title": "野党勢力が分散化 政権との向き合い方問われる通常国会に",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99378",
+   "time": "2026-12-30T01:47:48.000Z"
+  },
+  {
+   "title": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99398",
+   "time": "2026-12-30T01:13:00.000Z"
+  },
+  {
+   "title": "外務省 海外邦人の安全確保へ全世界共通の電話窓口 来年度設置",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99370",
+   "time": "2026-12-30T01:08:00.000Z"
+  },
+  {
+   "title": "JR西日本 広島と山口の在来線 運転再開 一部区間で大幅な遅れ",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99379",
+   "time": "2026-12-30T01:04:17.000Z"
+  },
+  {
+   "title": "ガザ地区の死者 7万5000人超 冬の雨期で人道状況が悪化",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99381",
+   "time": "2026-12-30T00:51:00.000Z"
+  },
+  {
+   "title": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99386",
+   "time": "2026-12-30T00:42:00.000Z"
+  },
+  {
+   "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
+   "time": "2026-12-30T00:24:00.000Z"
   },
   {
    "title": "政府 外国で情報収集を行う組織創設の検討本格化へ",
@@ -19,7 +89,7 @@
   {
    "title": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99322",
-   "time": "2026-12-29T20:53:38.000Z"
+   "time": "2026-12-29T20:53:00.000Z"
   },
   {
    "title": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
@@ -37,11 +107,6 @@
    "time": "2026-12-29T20:36:00.000Z"
   },
   {
-   "title": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261230de99350",
-   "time": "2026-12-29T20:33:45.000Z"
-  },
-  {
    "title": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
    "link": "https://news.web.nhk/newsweb/na/nd-20261230de99337",
    "time": "2026-12-29T20:31:24.000Z"
@@ -54,7 +119,7 @@
   {
    "title": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
    "link": "https://news.web.nhk/newsweb/na/nd-20261230de99338",
-   "time": "2026-12-29T20:21:17.000Z"
+   "time": "2026-12-29T20:21:00.000Z"
   },
   {
    "title": "韓国 最高裁判所長官の弾劾裁判手続きが始まる",
@@ -135,71 +200,6 @@
    "title": "愛知の山中に女性の遺体 交際相手が遺棄か 逮捕へ",
    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99212",
    "time": "2026-12-29T04:28:14.000Z"
-  },
-  {
-   "title": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99160",
-   "time": "2026-12-29T01:29:00.000Z"
-  },
-  {
-   "title": "キューバ滞在の日本人全員の安全を確認 茂木外相",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99175",
-   "time": "2026-12-29T00:59:00.000Z"
-  },
-  {
-   "title": "三重 熊野 住宅全焼で2人死亡 住人の90代姉妹と連絡取れず",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99145",
-   "time": "2026-12-28T20:41:00.000Z"
-  },
-  {
-   "title": "ニセ警察詐欺 被害が高額化 実在警察官かたる手口も",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99133",
-   "time": "2026-12-28T20:35:33.000Z"
-  },
-  {
-   "title": "航空機内持ち込みのモバイルバッテリー １月から容量引き下げ",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99134",
-   "time": "2026-12-28T20:33:00.000Z"
-  },
-  {
-   "title": "古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261228de99128",
-   "time": "2026-12-28T20:29:00.000Z"
-  },
-  {
-   "title": "ロシア大統領がスロバキア首相と会談 欧州の結束にくさびか",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99154",
-   "time": "2026-12-28T20:28:00.000Z"
-  },
-  {
-   "title": "佳子さま 32歳の誕生日",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99144",
-   "time": "2026-12-28T20:15:00.000Z"
-  },
-  {
-   "title": "米キューバ攻撃 経済への影響“限定的”見方も金融市場は注視",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261228de99121",
-   "time": "2026-12-28T20:13:40.000Z"
-  },
-  {
-   "title": "【政府対応】米キューバ攻撃で現地の日本人保護に万全期す方針",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99142",
-   "time": "2026-12-28T20:11:29.000Z"
-  },
-  {
-   "title": "関前文科相辞任 政府与党“態勢立て直す” 野党“一斉に批判”",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261229de99143",
-   "time": "2026-12-28T20:00:00.000Z"
-  },
-  {
-   "title": "アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261228de98953",
-   "time": "2026-12-28T19:26:00.000Z"
-  },
-  {
-   "title": "外務省“渡航延期含め再検討を”米キューバ攻撃受け注意喚起",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261228de99130",
-   "time": "2026-12-28T14:46:21.000Z"
   }
  ],
  "newsVideos": {
