@@ -1,25 +1,95 @@
 {
- "updated": "2027-01-01T23:40:08.809Z",
+ "updated": "2027-01-02T06:20:52.800Z",
  "news": [
   {
-   "title": "「アメリカはイランを攻撃した」トランプ大統領がSNSで表明",
+   "title": "羽田空港 日本航空の手荷物システムで不具合 一部の便で欠航も",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00436",
+   "time": "2027-01-02T06:18:24.000Z"
+  },
+  {
+   "title": "箱根駅伝 早稲田大が往路優勝 19年ぶり 5区で逆転【詳しく】",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00225",
+   "time": "2027-01-02T06:11:40.000Z"
+  },
+  {
+   "title": "【速報中】アメリカとイスラエル イランを攻撃 イラン側も報復",
    "link": "https://news.web.nhk/newsweb/na/nd-20270102de00263",
-   "time": "2027-01-01T23:39:08.000Z"
+   "time": "2027-01-02T06:02:48.000Z"
   },
   {
-   "title": "強い冬型の気圧配置 大雪や猛吹雪のおそれ 交通影響に警戒を",
+   "title": "ペルシャ湾周辺でのタンカー接岸禁止へ イラン革命防衛隊",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00430",
+   "time": "2027-01-02T05:59:24.000Z"
+  },
+  {
+   "title": "日本海側中心に積雪急増 福島県に「短時間大雪」交通影響警戒",
    "link": "https://news.web.nhk/newsweb/na/nd-20270101de00177",
-   "time": "2027-01-01T23:30:44.000Z"
+   "time": "2027-01-02T05:53:55.000Z"
   },
   {
-   "title": "【交通影響】空の便 一部が欠航 新幹線も運転取りやめ可能性",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
-   "time": "2027-01-01T23:27:41.000Z"
+   "title": "【デスク解説】アメリカとイスラエル イランに大規模攻撃",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00308",
+   "time": "2027-01-02T05:08:26.000Z"
   },
   {
    "title": "【動画】Pickup NEWS（1月2日）",
    "link": "https://news.web.nhk/newsweb/na/nd-20270101de00147",
-   "time": "2027-01-01T21:56:06.000Z"
+   "time": "2027-01-02T05:00:09.000Z"
+  },
+  {
+   "title": "【交通影響】空の便で欠航相次ぐ 新幹線おおむね平常通り運転",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+   "time": "2027-01-02T04:45:59.000Z"
+  },
+  {
+   "title": "米中央軍 イラン攻撃で“すべての爆弾の母”使用と発表",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00394",
+   "time": "2027-01-02T04:44:00.000Z"
+  },
+  {
+   "title": "公明 岡本代表 消費税減税めぐり“2年後に備え対策速やかに”",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00391",
+   "time": "2027-01-02T04:35:31.000Z"
+  },
+  {
+   "title": "トランプ大統領 モジタバ師の殺害は「五分五分 あるいは7対3」",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00392",
+   "time": "2027-01-02T04:27:40.000Z"
+  },
+  {
+   "title": "【エネルギー価格に影響は】アメリカとイスラエルがイラン攻撃",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00368",
+   "time": "2027-01-02T03:35:39.000Z"
+  },
+  {
+   "title": "【気象予報士解説】日本海側で大雪 北日本は猛吹雪に警戒を",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00262",
+   "time": "2027-01-02T03:06:12.000Z"
+  },
+  {
+   "title": "皇居で新年一般参賀",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00359",
+   "time": "2027-01-02T02:58:00.000Z"
+  },
+  {
+   "title": "キューバ アメリカが攻撃の施設を公開 製造無人機は“防衛用”",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00259",
+   "time": "2027-01-02T02:42:19.000Z"
+  },
+  {
+   "title": "餅をのどに詰まらせ7人搬送 東京都内 詰まらせた場合の対応は",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270102de00258",
+   "time": "2027-01-02T01:50:23.000Z"
+  },
+  {
+   "title": "復興シンボル 輪島「朝市通り」再生へ にぎわい戻るか課題",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261228de98869",
+   "time": "2027-01-02T01:46:13.000Z"
+  },
+  {
+   "title": "能登半島地震3年“住まい移行期”で再建状況に差 心のケア課題",
+   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99826",
+   "time": "2027-01-02T01:38:52.000Z"
   },
   {
    "title": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
@@ -30,11 +100,6 @@
    "title": "東北 山形など各新幹線 2日は運転の遅れや取りやめ可能性 JR東",
    "link": "https://news.web.nhk/newsweb/na/nd-20270101de00041",
    "time": "2027-01-01T20:57:00.000Z"
-  },
-  {
-   "title": "“海底に20ｍ段差”能登半島地震や過去地震の活断層か 富山大",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de00180",
-   "time": "2027-01-01T20:53:00.000Z"
   },
   {
    "title": "ことしは4月に統一地方選 与野党とも準備本格化へ",
@@ -75,11 +140,6 @@
    "title": "【気象予報士解説】北日本～西日本で大雪 猛吹雪に警戒を",
    "link": "https://news.web.nhk/newsweb/na/nd-20270101de99852",
    "time": "2027-01-01T10:26:20.000Z"
-  },
-  {
-   "title": "【ライブ配信 各地の様子】大雪や非常に強い風 猛吹雪に警戒を",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99714",
-   "time": "2027-01-01T10:14:00.000Z"
   },
   {
    "title": "明治神宮で倒木 複数人けが 強風の影響か 前橋では飛来物も",
@@ -140,66 +200,6 @@
    "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
    "link": "https://news.web.nhk/newsweb/na/nd-20270101de99853",
    "time": "2027-01-01T00:10:16.000Z"
-  },
-  {
-   "title": "仏マクロン大統領「ウクライナ支援の継続を」後任選挙控え",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99872",
-   "time": "2026-12-31T23:59:00.000Z"
-  },
-  {
-   "title": "ダウ平均株価 年間上昇率は3％に AIへの期待と懸念が交錯",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99850",
-   "time": "2026-12-31T22:24:14.000Z"
-  },
-  {
-   "title": "能登半島地震から3年 地震活動は低下も引き続き注意を",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99827",
-   "time": "2026-12-31T21:26:30.000Z"
-  },
-  {
-   "title": "長野市 3人が暮らす住宅で火災 2人が遺体で見つかる",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99825",
-   "time": "2026-12-31T20:57:20.000Z"
-  },
-  {
-   "title": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99829",
-   "time": "2026-12-31T20:34:00.000Z"
-  },
-  {
-   "title": "韓国ソウルで年越しイベント 寒波で冷え込むも大勢が新年祝う",
-   "link": "https://news.web.nhk/newsweb/na/nd-20270101de99828",
-   "time": "2026-12-31T20:17:00.000Z"
-  },
-  {
-   "title": "中国 習近平国家主席が新年祝辞 党大会に向けて団結呼びかけ",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99815",
-   "time": "2026-12-31T19:38:00.000Z"
-  },
-  {
-   "title": "トルコ ロシア製の地対空ミサイルを国外へ移送",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99805",
-   "time": "2026-12-31T15:09:09.000Z"
-  },
-  {
-   "title": "衆参両院議長 年頭にあたって所感を発表",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99734",
-   "time": "2026-12-31T15:04:15.000Z"
-  },
-  {
-   "title": "高市首相 年頭所感“責任ある積極財政元年”",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99731",
-   "time": "2026-12-31T15:03:00.000Z"
-  },
-  {
-   "title": "天皇皇后両陛下 ことしも被災地を訪問へ",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99736",
-   "time": "2026-12-31T15:02:00.000Z"
-  },
-  {
-   "title": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
-   "link": "https://news.web.nhk/newsweb/na/nd-20261231de99786",
-   "time": "2026-12-31T13:54:00.000Z"
   }
  ],
  "newsVideos": {
